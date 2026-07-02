@@ -11,9 +11,8 @@
 
 ## 安装方式
 
-下载Release中的.zip文件然后解压
-若要在Python环境下运行,请将SDL2.dll,SDL2_image.dll,SDL2_mixer.dll与SDL2_ttf.dll置于目录下
-你也可以下载Release并使用其中的.dll文件
+- 下载Release中的.zip文件然后解压.
+- 若要直接在Python环境下运行,请将SDL2.dll,SDL2_image.dll,SDL2_mixer.dll与SDL2_ttf.dll置于目录下.你也可以下载Release并使用其中的.dll文件.
 
 ## 
 
